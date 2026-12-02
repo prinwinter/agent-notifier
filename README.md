@@ -1,6 +1,6 @@
 # Agent Notifier
 
-Sound notifications when Claude Code or Codex needs your attention
+Sound notifications for AI coding agents in VS Code.
 
 [[Marketplace]](https://marketplace.visualstudio.com/items?itemName=prinwinter.agent-notifier)
 
